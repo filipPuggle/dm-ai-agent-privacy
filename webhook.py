@@ -57,27 +57,26 @@ REPLY_DELAY_MAX_SEC = float(os.getenv("REPLY_DELAY_MAX_SEC", "7.0"))
 # === Texte ofertă ===
 OFFER_TEXT_RO = (
     
-    "❤️ Facem o astfel de lucrare după poza trimisă de dvs 😊\n\n"
-    "💖 Se realizează o schiță a pozei cu toate detaliile. \n\n"
-    "📸 La necesitate pot fi introduse careva corectări în desen \n\n"
-    "💡 Lampa este multicoloră, 16 nuanțe și o telecomandă !✨\n\n"
+    "❤️ Realizăm modele de lămpi personalizate,\ndupă textul sau poza trimisă de dvs. 😊\n\n"
+    "💡 Lampa este multicoloră, are 16 nuanțe și o telecomandă !✨\n\n"
     "⚡ Oferim garanție la toată electronica \n\n"
     "🎁 Împachetăm sub formă de cadou\n\n"
-    "💰 Toate acestea la doar 779 lei !\n\n"
-    "👉 Dacă aveți o poză, vă putem face un desen pentru ca să vedeți ce se poate primi !\n\n"
-    " Dumneavoastră ați ales poza ?"
+    "💰 Lampa după text costă 699 MDL !\n\n"
+    "💰 Modelul după poză este la doar 779 MDL !\n\n"
+    "👉 Vă putem face un desen pentru a vedea ce se poate primi !\n\n"
+    " Dumneavoastră ați ales textul sau poza ?"
 )
 OFFER_TEXT_RU = (
    
-    "❤️ Мы делаем такую работу по фотографии, которую вы отправляете 😊\n\n"
-    "💖 Создаётся эскиз вашего фото с всеми деталями.\n\n"
-    "📸 При необходимости можно внести некоторые корректировки в рисунок\n\n"
+    "❤️ Мы изготавливаем персонализированные модели ламп 😊\n\n"
+    "💖 По тексту или фотографии, которую вы отправляете\n\n"
     "💡 Лампа многоцветная, 16 оттенков и пульт дистанционного управления! ✨\n\n"
     "⚡ Мы предоставляем гарантию на всю электронику\n\n"
     "🎁 Упаковываем в подарочную упаковку\n\n"
-    "💰 Всё это всего за 779 лей!\n\n"
-    "👉 Если у вас есть фотография, мы можем сделать рисунок, чтобы вы увидели, что можно получить!\n\n"
-    " Вы выбрали фотографию?"
+    "💰 Лампа по тексту стоит 699 лей!\n\n"
+    "💰 Модель по фотографии всего за 779 лей!\n\n"
+    "👉 Мы можем сделать рисунок, чтобы вы увидели, что можно получить!\n\n"
+    " Вы выбрали текст или фотографию ?"
 )
 
 # === Neon sign messages ===
