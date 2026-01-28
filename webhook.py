@@ -57,12 +57,12 @@ REPLY_DELAY_MAX_SEC = float(os.getenv("REPLY_DELAY_MAX_SEC", "7.0"))
 # === Texte ofertă ===
 OFFER_TEXT_RO = (
     
-    "❤️ Realizăm modele de lămpi personalizate,\ndupă textul sau poza trimisă de dvs. 😊\n\n"
+    "❤️ Realizăm modele de lămpi personalizate, după textul sau poza trimisă de dvs.\n\n"
     "💡 Lampa este multicoloră, are 16 nuanțe și o telecomandă !✨\n\n"
     "⚡ Oferim garanție la toată electronica \n\n"
     "🎁 Împachetăm sub formă de cadou\n\n"
-    "💰 Lampa după text costă 699 MDL !\n\n"
-    "💰 Modelul după poză este la doar 779 MDL !\n\n"
+    "💰 Lampa după text este 699 MDL !\n\n"
+    "😊 Modelul după poză e la preț de 779 MDL !\n\n"
     "👉 Vă putem face un desen pentru a vedea ce se poate primi !\n\n"
     " Dumneavoastră ați ales textul sau poza ?"
 )
