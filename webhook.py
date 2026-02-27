@@ -433,12 +433,8 @@ LOCATION_DELIVERY_CHISINAU = (
     "Livrează timp de o zi lucrătoare\n\n"
     "Direct la adresa comodă\n\n"
     "Sună și se înțelege din timp\n\n"
-    "Livrarea e 65 lei\n\n"
-    "La fel din Chișinău este posibilă preluarea comenzii din oficiu\n\n"
-    "De luni până vineri la adresa Feredeului 4/4\n\n"
-    "În intervalul orelor 9:00-16:00\n\n"
-    "Cum vă este mai comod ?\n"
-    "Cu livrare sau preluare din oficiu?"
+    "Livrarea e 65 lei"
+    
 )
 
 LOCATION_DELIVERY_BALTI = (
@@ -1098,13 +1094,13 @@ PAYMENT_TEXT_RU = (
 ADVANCE_DETAILS_TEXT_RO = (
     "Avansul se poate achita prin transfer pe card.\n\n"
     "5397 0200 6122 9082 cont MAIB\n\n"
-    "069177031 MIA plăți instant\n\n"
+    "078644237 MIA plăți instant\n\n"
     "După transfer, expediați o poză a chitanței, pentru confirmarea transferului."
 )
 
 ADVANCE_DETAILS_TEXT_RU = (
     "Предоплата может быть внесена переводом на карту: "
-    "5397 0200 6122 9082 (счёт MAIB) или через MIA мгновенные платежи по номеру 062176586. "
+    "5397 0200 6122 9082 (счёт MAIB) или через MIA мгновенные платежи по номеру 078644237. "
     "После перевода, пожалуйста, отправьте фото квитанции для подтверждения."
 )
 
