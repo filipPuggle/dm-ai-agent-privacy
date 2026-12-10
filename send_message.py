@@ -5,17 +5,18 @@ import time
 # ===== Config comun =====
 GRAPH_VERSION = (os.getenv("GRAPH_VERSION") or "v23.0").strip()
 
-IG_GRAPH_BASE = f"https://graph.instagram.com/{GRAPH_VERSION}"  # pentru DM (Instagram Graph)
-FB_GRAPH_BASE = f"https://graph.facebook.com/{GRAPH_VERSION}"   # pentru replies la comentarii (Facebook Graph)
+# Unified Login issues a system-user token. That token is accepted only on
+# graph.facebook.com. graph.instagram.com is for the older Instagram user token.
+FB_GRAPH_BASE = f"https://graph.facebook.com/{GRAPH_VERSION}"
 
 
 def send_instagram_message(recipient_igsid: str, text: str) -> dict:
     """
-    Trimite un DM către un utilizator Instagram (IGSID) via Instagram Graph API.
+    Trimite un DM către un utilizator Instagram (IGSID).
     Endpoint:
-      POST https://graph.instagram.com/{VERSION}/{IG_ID}/messages
+      POST https://graph.facebook.com/{VERSION}/{IG_ID}/messages
     Auth:
-      Authorization: Bearer <PAGE_ACCESS_TOKEN> (token de pagină sau system-user cu permisiuni IG Messaging)
+      Authorization: Bearer <PAGE_ACCESS_TOKEN> (system-user token din Unified Login)
     Body (JSON):
       { "recipient": {"id": "<IGSID>"}, "message": {"text": "<text>"} }
     Env necesare:
@@ -30,7 +31,7 @@ def send_instagram_message(recipient_igsid: str, text: str) -> dict:
             "Pentru send_instagram_message lipsesc env: PAGE_ACCESS_TOKEN și/sau IG_ID/PAGE_ID."
         )
 
-    url = f"{IG_GRAPH_BASE}/{ig_id}/messages"
+    url = f"{FB_GRAPH_BASE}/{ig_id}/messages"
     headers = {"Authorization": f"Bearer {access_token}"}
     payload = {
         "recipient": {"id": str(recipient_igsid)},
@@ -77,9 +78,9 @@ def reply_public_to_comment(ig_comment_id: str, text: str) -> dict:
 
 def send_instagram_image(recipient_id: str, image_url: str) -> dict:
     """
-    Trimite o imagine către un utilizator Instagram (IGSID) via Instagram Graph API.
+    Trimite o imagine către un utilizator Instagram (IGSID).
     Endpoint:
-      POST https://graph.instagram.com/{VERSION}/{IG_ID}/messages
+      POST https://graph.facebook.com/{VERSION}/{IG_ID}/messages
     Auth:
       Authorization: Bearer <PAGE_ACCESS_TOKEN>
     Body (JSON):
@@ -93,7 +94,7 @@ def send_instagram_image(recipient_id: str, image_url: str) -> dict:
             "Pentru send_instagram_image lipsesc env: PAGE_ACCESS_TOKEN și/sau IG_ID/PAGE_ID."
         )
 
-    url = f"{IG_GRAPH_BASE}/{ig_id}/messages"
+    url = f"{FB_GRAPH_BASE}/{ig_id}/messages"
     headers = {"Authorization": f"Bearer {access_token}"}
     payload = {
         "recipient": {"id": str(recipient_id)},
